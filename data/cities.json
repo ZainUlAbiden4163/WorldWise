@@ -1,0 +1,40 @@
+{
+  "cities": [
+    {
+      "id": "82cc",
+      "cityName": "Daganzo de Arriba",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-11-14T14:32:28.229Z",
+      "notes": "test",
+      "position": {
+        "lat": "40.58058466412764",
+        "lng": "-3.4497070312500004"
+      }
+    },
+    {
+      "id": "fcf4",
+      "cityName": "Rawalpindi",
+      "country": "Pakistan",
+      "emoji": "🇵🇰",
+      "date": "2025-11-14T14:33:17.369Z",
+      "notes": "Test",
+      "position": {
+        "lat": "33.46810795527896",
+        "lng": "73.25683593750001"
+      }
+    },
+    {
+      "id": "3308",
+      "cityName": "Ulytau",
+      "country": "Kazakhstan",
+      "emoji": "🇰🇿",
+      "date": "2025-11-14T14:33:32.464Z",
+      "notes": "test",
+      "position": {
+        "lat": "47.41322033016904",
+        "lng": "66.88476562500001"
+      }
+    }
+  ]
+}
